@@ -1,5 +1,5 @@
 # Basic config
-baseURL = "https://example.com"
+baseURL = "https://via-dev.github.io"
 copyright = "Copyright V.I.A."
 defaultContentLanguage = "pt"
 
