@@ -1,6 +1,5 @@
 # Basic config
 baseURL = "https://example.com"
-theme = "hugo-bearcub"
 copyright = "Copyright V.I.A."
 defaultContentLanguage = "pt"
 
