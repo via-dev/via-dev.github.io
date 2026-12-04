@@ -23,14 +23,14 @@ enableRobotsTXT = true
 [languages]
   [languages.en]
     title = "Vitor Iannotta Azevedo"
-    label = "en-US 🇺🇸"
+    label = "English 🇺🇸"
     locale = "en-US"
     contentDir = "content.en"
     [languages.en.params]
       madeWith = "Made with [Bear Cub](https://github.com/clente/hugo-bearcub)"
   [languages.pt]
     title = "Vitor Iannotta Azevedo"
-    label = "pt-BR 🇧🇷"
+    label = "Português 🇧🇷"
     locale = "pt-BR"
     contentDir = "content.pt"
     [languages.pt.params]

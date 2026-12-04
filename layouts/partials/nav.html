@@ -10,13 +10,11 @@
   {{ $translations = merge $translations (dict .Language.Lang .) }}
 {{ end }}
 
-<!-- Create a link to every translation -->
+<!-- Create a link to every translation except the current language -->
 {{ with .Rotate "language" }}
   {{ range . }}
-    {{ if eq .Site.Language $.Site.Language }}
-       <a aria-current="page" href="{{ .Permalink }}">{{ .Site.Language.Label }}</a>
-    {{ else }}
-       <a href="{{ .Permalink }}">{{ .Site.Language.Label }}</a>
+    {{ if ne .Language $.Language }}
+      <a href="{{ .Permalink }}">{{ .Language.Label }}</a>
     {{ end }}
   {{ end }}
 {{ end }}
